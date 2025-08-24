@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tela Inicial</title>
+  <link rel="stylesheet" href="telainicial.css">
+</head>
+<body>
+   <main class="screen">
+     <img class="logo" src="BMS Veículos.jpg" alt="Logo" />
+   </main>
+
+  <div class="menu-btn" id="menu-btn">☰</div>
+
+  <div class="sidebar" id="sidebar">
+    <ul>
+      <li><a href="#">Cadastrar Novo Veículo</a></li>
+      <li><a href="#">Acessar Veículos Cadastrados</a></li>
+      <li><a href="#">Histórico de Entrada e Saída</a></li>
+      <li><a href="#">Meus Dados</a></li>
+      <li class="logout"><a href="#">⎋ Sair</a></li>
+    </ul>
+  </div>
+
+  <div class="overlay" id="overlay"></div>
+
+  
+
+  <script>
+    const menuBtn = document.getElementById("menu-btn");
+    const sidebar = document.getElementById("sidebar");
+    const overlay = document.getElementById("overlay");
+
+    menuBtn.addEventListener("click", () => {
+      sidebar.classList.toggle("active");
+      overlay.classList.toggle("active");
+    });
+
+    overlay.addEventListener("click", () => {
+      sidebar.classList.remove("active");
+      overlay.classList.remove("active");
+    });
+  </script>
+
+</body>
+</html>
